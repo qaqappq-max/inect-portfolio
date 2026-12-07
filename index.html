@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://api.fontshare.com https://cdn.jsdelivr.net https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; font-src https://cdn.fontshare.com https://cdn.jsdelivr.net https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>INECT Portfolio</title>
+  <meta name="description" content="INECT portfolio — games, software and kiosk content development.">
+  <meta name="theme-color" content="#121316">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="INECT Portfolio">
+  <meta property="og:description" content="Games, software, kiosk and exhibition content, web and apps. Outsourced development by INECT, Seoul.">
+  <meta property="og:image" content="/assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/brand/favicon.png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&amp;display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;family=Noto+Sans+SC:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="is-home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="INECT home"><img src="assets/img/brand/logo_white.png" alt="INECT" width="600" height="600"></a>
+    <nav class="top-nav" id="topNav" aria-label="Categories"></nav>
+    <div class="top-actions">
+      <button class="contact-btn" id="contactBtn" type="button">Contact</button>
+      <div class="lang">
+        <button class="lang-btn" id="langBtn" type="button" aria-haspopup="listbox" aria-expanded="false"></button>
+        <ul class="lang-menu" id="langMenu" role="listbox"></ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="view" id="view-home"></div>
+    <div class="view" id="view-cat"></div>
+    <div class="view" id="view-project"></div>
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+
+  <div class="modal" id="contactModal" role="dialog" aria-modal="true"><div class="modal-card"></div></div>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true"></div>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/data-games.js"></script>
+  <script src="assets/js/data-rest.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
