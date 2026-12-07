@@ -8,7 +8,7 @@
 
   const D = window.PORTFOLIO;
   const UI = window.UI_TEXT;
-  const LANGS = ["ko", "en", "ja", "zh"];
+  const LANGS = ["en", "ko", "ja", "zh"];
   const LANG_LABEL = { ko: "한국어", en: "English", ja: "日本語", zh: "简体中文" };
   const LANG_SHORT = { ko: "KO", en: "EN", ja: "JA", zh: "ZH" };
 
@@ -22,14 +22,7 @@
     let saved = null;
     try { saved = localStorage.getItem("inect.lang"); } catch (e) { /* storage blocked */ }
     if (LANGS.includes(saved)) return saved;
-    const nav = (navigator.languages || [navigator.language || "ko"]).map((l) => l.toLowerCase());
-    for (const l of nav) {
-      if (l.startsWith("ko")) return "ko";
-      if (l.startsWith("ja")) return "ja";
-      if (l.startsWith("zh")) return "zh";
-      if (l.startsWith("en")) return "en";
-    }
-    return "ko";
+    return "en"; // default: English for every first-time visitor, regardless of browser language
   }
   let lang = detectLang();
 
